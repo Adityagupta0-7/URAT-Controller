@@ -6,9 +6,9 @@ This project implements a UART (Universal Asynchronous Receiver/Transmitter) con
 
 ## Files
 
-- `uart_tx.sv` – UART Transmitter
-- `uart_rx_fast.sv` – UART Receiver
-- `tb_random_tr.sv` – Random transmission testbench
+- `uart_tx.v` – UART Transmitter
+- `uart_rx_fast.v` – UART Receiver
+- `urat_tb.v` –  Testbench
 - `tb_continuous_tr.sv` – Continuous transmission testbench
 
 ## Features
